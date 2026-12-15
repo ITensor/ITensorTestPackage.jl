@@ -26,6 +26,7 @@ jobs:
     name: "Tests"
     uses: "ITensor/ITensorActions/.github/workflows/Tests.yml@mf/tests-matrix"
     with:
+      run-all-on-draft: true
       localregistry: "https://github.com/ITensor/ITensorRegistry.git"
     secrets:
       CODECOV_TOKEN: "${{ secrets.CODECOV_TOKEN }}"
